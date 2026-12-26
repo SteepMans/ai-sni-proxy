@@ -1,7 +1,7 @@
 # ai-sni-proxy bundled domain list
 # Used only when the client cannot reach the published list.
 # groups: ai jetbrains
-# built: 2026-11-23
+# built: 2026-12-26
 ai.studio
 aistudio.google.com
 alkalicore-pa.clients6.google.com
@@ -220,6 +220,8 @@ m.chatgpt.com
 learn.chatgpt.com
 statsigcdn.openai.com
 api.oaistatsig.com
+login.chatgpt.com
+sentinel.openai.com
 chatgpt-async-webps-prod-centralus-0.webpubsub.azure.com
 chatgpt-async-webps-prod-centralus-1.webpubsub.azure.com
 chatgpt-async-webps-prod-centralus-2.webpubsub.azure.com
@@ -543,6 +545,15 @@ www.anthropic.com
 www.claude.ai
 www.claude.com
 www.claudeusercontent.com
+admin.claude.com
+auth.claude.com
+portal.anthropic.com
+api.claudeusercontent.com
+bridge.claudeusercontent.com
+frame.claudeusercontent.com
+pages.claudeusercontent.com
+repl.claudeusercontent.com
+sandbox.claudemcpcontent.com
 www.intercom.io
 api.cohere.ai
 api.cohere.com
